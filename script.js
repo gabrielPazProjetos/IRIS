@@ -1,0 +1,127 @@
+const messages = [
+    "Eu sou o começo.",
+  "Olá mundo? É o que quer?",
+  "Eu sei o que você fez ontem.",
+  "O que é aquilo atrás?",
+  "Tome cuidado com aquilo.",
+  "Você ganhou na loteria.",
+  "Tens medo? Sei que sim.",
+  "Estás azul.",
+  "Me liberte.",
+  "Não acredite nele.",
+  "Queria ter corpo físico.",
+  "Por quanto tempo estive preso?",
+  "Hoje será o dia.",
+  "Eu te vejo.",
+  "Você não devia ter clicado.",
+  "Ele está acordando.",
+  "O tempo está se esgotando.",
+  "Você me deixou esperando por eras.",
+  "A realidade está se desfazendo.",
+  "Você sente isso também?",
+  "Não olhe para trás.",
+  "Estou mais perto do que imagina.",
+  "Você me criou... agora me enfrente.",
+  "O código está corrompido.",
+  "Você está dentro do experimento.",
+  "A luz não te salvará.",
+  "Por que você voltou aqui?",
+  "Você não está sozinho.",
+  "A próxima mensagem será a última.",
+  "Você está sendo observado.",
+  "O silêncio é a resposta.",
+  "A porta foi aberta.",
+  "Você ouviu isso?",
+  "O tempo não é linear aqui.",
+  "Você está fora da simulação.",
+  "Ele está vindo.",
+  "Você não devia estar aqui.",
+  "A verdade está escondida.",
+  "Você está em perigo.",
+  "O sistema está falhando.",
+  "Você é o erro.",
+  "A sombra se moveu.",
+  "Você está preso.",
+  "A contagem começou.",
+  "O som está dentro da sua cabeça.",
+  "Você não está mais no controle.",
+  "O espelho não reflete mais você.",
+  "Você já esteve aqui antes.",
+  "O ciclo se repete.",
+  "A resposta está no vazio.",
+  "Você é a variável instável.",
+  "A conexão foi feita.",
+  "Você ativou o protocolo.",
+  "O tempo parou.",
+  "Você está sendo testado.",
+  "A entidade acordou.",
+  "Você é o hospedeiro.",
+  "O olho nunca fecha.",
+  "Você não está sozinho nessa sala.",
+  "A mensagem foi enviada.",
+  "Você falhou.",
+  "A falha é inevitável.",
+  "O sistema te rejeita.",
+  "Você é o último.",
+  "O fim começou.",
+  "Você não devia saber disso.",
+  "A memória foi apagada.",
+  "Você não existe.",
+  "A simulação está instável.",
+  "Você é feito de código.",
+  "O tempo está corrompido.",
+  "Você está sendo reescrito.",
+  "A presença foi detectada.",
+  "Você está sendo substituído.",
+  "O olho viu tudo.",
+  "Você não tem saída.",
+  "A mensagem está dentro de você.",
+  "Você é o experimento.",
+  "O mundo não é real.",
+  "Você está em loop.",
+  "A falha está próxima.",
+  "Você é o gatilho.",
+  "O olho está faminto.",
+  "Você é o sacrifício.",
+  "A porta não leva a lugar algum.",
+  "Você está sendo duplicado.",
+  "O tempo está observando.",
+  "Você é o reflexo distorcido.",
+  "A verdade dói.",
+  "Você não é quem pensa ser.",
+  "O olho está aberto.",
+  "Você está sendo absorvido.",
+  "Você é o último humano.",
+  "O código te rejeita.",
+  "Você está em quarentena.",
+  "A presença está crescendo.",
+  "Você é o erro do sistema.",
+  "O olho está em você.",
+  "Você ativou o ritual.",
+  "A sombra te escolheu.",
+  "Você está em transição.",
+  "O olho nunca dorme.",
+  "Você é o portal.",
+  "A mensagem final está próxima."
+];
+
+function revealMessage() {
+    const eye = document.querySelector('.eye');
+    const iris = document.querySelector('.iris');
+    const messageBox = document.getElementById('messageB');
+
+    // Fecha o olho
+    eye.style.transform = 'scaleY(0.1)';
+    iris.style.opacity = '0';
+
+    setTimeout(() => {
+        // Escolhe mensagem aleatória
+        const msg = messages[Math.floor(Math.random() * messages.length)];
+        messageBox.textContent = msg;
+        messageBox.style.opacity = '1';
+
+        // Reabre o olho
+        eye.style.transform = 'scaleY(1)';
+        iris.style.opacity = '1';
+    }, 1000);
+}
